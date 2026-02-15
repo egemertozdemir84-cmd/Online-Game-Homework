@@ -1,0 +1,54 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #222;
+    color: white;
+}
+
+#game {
+    width: 400px;
+    height: 500px;
+    margin: 20px auto;
+    position: relative;
+    background-color: #444;
+    overflow: hidden;
+    border: 3px solid white;
+}
+
+#player {
+    width: 50px;
+    height: 50px;
+    background-color: lime;
+    position: absolute;
+    bottom: 20px;
+    left: 175px;
+}
+
+#obstacle {
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    position: absolute;
+    top: 0;
+    left: 175px;
+}
+
+#questionBox {
+    position: absolute;
+    top: 150px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+button {
+    margin: 10px;
+    padding: 10px 20px;
+}
